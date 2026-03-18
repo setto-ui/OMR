@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+_temp_boxes/
+*.zip
+soo.py
+detect_crop_fixed.py
+gradeall2_detect.py
+preprocess_fix.py
